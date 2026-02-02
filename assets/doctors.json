@@ -1,0 +1,394 @@
+[
+  {
+    "doctor_name": "Dr. Peryanka Jagdeesh Kumar Bajaj",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-911-911",
+    "email": "peryanka.bajaj@gmail.com",
+    "hospital_or_clinic_name_address": "Aga Khan University Hospital, Karachi",
+    "timing": "Mon, Wed 09:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Saadia Tabassum",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-911-911",
+    "email": "saadia.tabassum@hotmail.com",
+    "hospital_or_clinic_name_address": "Aga Khan University Hospital, Karachi",
+    "timing": "Tue, Thu 14:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Sabeika Raza",
+    "specialization": "Pediatric Dermatology",
+    "contact": " +92-21-111-911-911",
+    "email": "sabeika.raza@yahoo.com",
+    "hospital_or_clinic_name_address": "Aga Khan University Hospital, Karachi",
+    "timing": "Mon, Fri 10:00–12:30"
+  },
+  {
+    "doctor_name": "Dr. Sadia Masood",
+    "specialization": "Immunodermatology & Clinical Dermatology",
+    "contact": " +92-21-111-911-911",
+    "email": "sadia.masood@outlook.com",
+    "hospital_or_clinic_name_address": "Aga Khan University Hospital, Karachi",
+    "timing": "Wed 15:00–18:00"
+  },
+  {
+    "doctor_name": "Dr. Shaheen Naveed",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-911-911",
+    "email": "shaheen.naveed@icloud.com",
+    "hospital_or_clinic_name_address": "Aga Khan University Hospital, Karachi",
+    "timing": "Tue 09:00–11:30"
+  },
+  {
+    "doctor_name": "Dr. Syed Hatim Ali Shah",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-456-456",
+    "email": "syed.shah@gmail.com",
+    "hospital_or_clinic_name_address": "Liaquat National Hospital, Karachi",
+    "timing": "Mon, Thu 15:00–18:00"
+  },
+  {
+    "doctor_name": "Dr. Ayesha Hina",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-456-456",
+    "email": "ayesha.hina@hotmail.com",
+    "hospital_or_clinic_name_address": "Liaquat National Hospital, Karachi",
+    "timing": "Wed 09:30–12:30"
+  },
+  {
+    "doctor_name": "Dr. Syed Jafar Imam",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-456-456",
+    "email": "syed.imam@yahoo.com",
+    "hospital_or_clinic_name_address": "Liaquat National Hospital, Karachi",
+    "timing": "Tue, Fri 14:00–16:30"
+  },
+  {
+    "doctor_name": "Dr. Muhammad Rizwan",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-456-456",
+    "email": "muhammad.rizwan@outlook.com",
+    "hospital_or_clinic_name_address": "Liaquat National Hospital, Karachi",
+    "timing": "Mon 10:00–13:00"
+  },
+  {
+    "doctor_name": "Dr. Saadia Tabassum (LNH)",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-456-456",
+    "email": "saadia.tabassum2@icloud.com",
+    "hospital_or_clinic_name_address": "Liaquat National Hospital, Karachi",
+    "timing": "Thu 16:00–18:00"
+  },
+  {
+    "doctor_name": "Dr. Farina Zameer",
+    "specialization": "Clinical Dermatology & Aesthetic Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "farina.zameer@gmail.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Wed, Sat 15:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Rafiullah Asim Qureshi",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "rafiullah.qureshi@hotmail.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Tue, Thu 16:00–18:00"
+  },
+  {
+    "doctor_name": "Dr. Sher Mohammed",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "sher.mohammed@yahoo.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Mon, Wed 17:00–20:00"
+  },
+  {
+    "doctor_name": "Dr. Tayyaba Iqbal",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "tayyaba.iqbal@outlook.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Fri 10:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Asim Ahmed Afaque",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "asim.afaque@icloud.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Tue 11:00–13:00"
+  },
+  {
+    "doctor_name": "Dr. Sayed Javed Wasim",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "sayed.wasim@gmail.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Mon, Thu 13:00–16:00"
+  },
+  {
+    "doctor_name": "Dr. Syeda Shahmoona Tirmizi",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "syeda.tirmizi@hotmail.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Wed 09:00–11:30"
+  },
+  {
+    "doctor_name": "Dr. Najia Ashraf",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "najia.ashraf@yahoo.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Tue 15:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Tania Shaikh",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "tania.shaikh@outlook.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Fri 10:30–12:30"
+  },
+  {
+    "doctor_name": "Dr. Zara Shah",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "zara.shah@icloud.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Mon 14:00–16:00"
+  },
+  {
+    "doctor_name": "Dr. Sheeza Ali",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "sheeza.ali@gmail.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Thu 09:00–11:00"
+  },
+  {
+    "doctor_name": "Dr. Sumera Memon",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "sumera.memon@hotmail.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Tue 10:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Syed Gauhar Alam",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "syed.alam@yahoo.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Wed 15:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Mahwish Fawad",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "mahwish.fawad@outlook.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Mon 11:00–13:00"
+  },
+  {
+    "doctor_name": "Dr. Samina Habib",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "samina.habib@icloud.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Fri 14:00–16:00"
+  },
+  {
+    "doctor_name": "Dr. Khawaja Muhammad Salik",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-222 662",
+    "email": "khawaja.salik@gmail.com",
+    "hospital_or_clinic_name_address": "National Medical Centre (NMC), Karachi",
+    "timing": "Mon 09:00–11:30"
+  },
+  {
+    "doctor_name": "Dr. Maria Madni",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-222 662",
+    "email": "maria.madni@hotmail.com",
+    "hospital_or_clinic_name_address": "National Medical Centre (NMC), Karachi",
+    "timing": "Tue 14:00–16:00"
+  },
+  {
+    "doctor_name": "Dr. J. I. Bhatti",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-222 662",
+    "email": "j.bhatti@yahoo.com",
+    "hospital_or_clinic_name_address": "National Medical Centre (NMC), Karachi",
+    "timing": "Wed 10:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Azam J. Samdani",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-222 662",
+    "email": "azam.samdani@outlook.com",
+    "hospital_or_clinic_name_address": "National Medical Centre (NMC), Karachi",
+    "timing": "Thu 15:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Om Parkash A. Halbani",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-222 662",
+    "email": "om.halbani@icloud.com",
+    "hospital_or_clinic_name_address": "National Medical Centre (NMC), Karachi",
+    "timing": "Fri 09:30–11:30"
+  },
+  {
+    "doctor_name": "Dr. Irfan Ahmed Kakezai",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-35374361",
+    "email": "irfan.kakezai@gmail.com",
+    "hospital_or_clinic_name_address": "Park Lane Hospital / Clifton Clinics, Karachi",
+    "timing": "Mon, Wed 16:00–18:00"
+  },
+  {
+    "doctor_name": "Dr. Ahmad Rabb",
+    "specialization": "Cosmetic Dermatology & Clinical Dermatology",
+    "contact": " +92-21-35374361",
+    "email": "ahmad.rabb@hotmail.com",
+    "hospital_or_clinic_name_address": "Park Lane / Clifton / Clifton clinics, Karachi",
+    "timing": "Tue 10:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Naseem Usmani",
+    "specialization": "Cosmetic Dermatology & Trichology",
+    "contact": " +92-21-35374361",
+    "email": "naseem.usmani@yahoo.com",
+    "hospital_or_clinic_name_address": "Clifton / DHA clinics, Karachi",
+    "timing": "Wed 14:00–16:00"
+  },
+  {
+    "doctor_name": "Dr. Khilji Faisal Arif",
+    "specialization": "Cosmetic Dermatology & Dermatologic Surgery",
+    "contact": " +92-21-35334161",
+    "email": "khilji.arif@outlook.com",
+    "hospital_or_clinic_name_address": "The Skin Clinic, Zamzama, Karachi",
+    "timing": "Tue, Thu 17:00–19:00"
+  },
+  {
+    "doctor_name": "Dr. Zain Latif",
+    "specialization": "Trichology / Hair Transplant Surgery",
+    "contact": " +92-21-35134161",
+    "email": "zain.latif@icloud.com",
+    "hospital_or_clinic_name_address": "Wellcare Skin & Hair Transplant Centre, Karachi",
+    "timing": "Mon 11:00–13:00"
+  },
+  {
+    "doctor_name": "Dr. Asim Ahmed Afaque",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "moiz.motiwala@gmail.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Tue 15:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Moiz Ali Motiwala",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "moiz.motiwala@gmail.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Wed 10:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Imtiaz Manzoor",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "Imtiaz@yahoo.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Thu 14:00–16:00"
+  },
+  {
+    "doctor_name": "Dr. Shireen Safdar",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "shireen.safdar@yahoo.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital, Karachi",
+    "timing": "Mon 09:00–11:00"
+  },
+  {
+    "doctor_name": "Dr. Moazzam",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-942-942",
+    "email": "Mozzam_abbas@icloud.com",
+    "hospital_or_clinic_name_address": "Ziauddin Hospital, Karachi",
+    "timing": "Tue 10:00–12:00"
+  },
+  {
+    "doctor_name": "Dr. Arif sohail",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-99215740",
+    "email": "Arif.ali@gmail.com",
+    "hospital_or_clinic_name_address": "Civil Hospital / DUHS, Karachi",
+    "timing": "Fri 09:00–11:00"
+  },
+  {
+    "doctor_name": "Dr. Shaiqa Ali",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-111-724 000",
+    "email": "Shaiqa1982@hotmail.com",
+    "hospital_or_clinic_name_address": "South City Hospital, Karachi",
+    "timing": "Wed 15:00–17:00"
+  },
+  {
+    "doctor_name": "Dr. Farhan Mir Shaikh",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-35393209",
+    "email": "farhan.shaikh@hotmail.com",
+    "hospital_or_clinic_name_address": "Sir Syed Hospital, Karachi",
+    "timing": "Tue 11:00–13:00"
+  },
+  {
+    "doctor_name": "Dr. Faryal Shareef",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-35974637",
+    "email": "shareef19@outlook.com",
+    "hospital_or_clinic_name_address": "Private clinics  Karachi",
+    "timing": "Thu 09:30–11:30"
+  },
+  {
+    "doctor_name": "Dr. Humaira Maryam",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-35821421",
+    "email": "humaira.maryam@outlook.com",
+    "hospital_or_clinic_name_address": "Private clinics  Karachi",
+    "timing": "Mon 13:00–15:00"
+  },
+  {
+    "doctor_name": "Dr. Sadaf Khan",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-37621621",
+    "email": "Sadafkhan@gmail.com",
+    "hospital_or_clinic_name_address": "Private clinics  Karachi",
+    "timing": "Wed 16:00–18:00"
+  },
+  {
+    "doctor_name": "Dr. Rajesh Kumar Wadhwa",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-36789400",
+    "email": "kumarwad@gmail.com",
+    "hospital_or_clinic_name_address": "Saifee Hospital / Park Lane listings, Karachi",
+    "timing": "Tues,Wed 13:00–15:00"
+  },
+  {
+    "doctor_name": "Dr. Mateen",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-35862937",
+    "email": "itsdocmateen@hotmail.com",
+    "hospital_or_clinic_name_address": "National Medical Centre (NMC), Karachi",
+    "timing": "Mon-Fri 14:00-20:00"
+  },
+  {
+    "doctor_name": "Dr. Anwar Tanoli",
+    "specialization": "Clinical Dermatology",
+    "contact": " +92-21-35393209",
+    "email": "anwar.tanoli@gmail.com",
+    "hospital_or_clinic_name_address": "Sir Syed Hospital, Karachi",
+    "timing": "Tue, Thu 17:00–19:00"
+  }
+]
